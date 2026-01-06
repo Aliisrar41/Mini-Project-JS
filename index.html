@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartGate Exam System</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="card">
+        <h2>
+            <i class="fa-solid fa-user-check"></i>
+            SmartGate Exam System
+        </h2>
+
+        <!-- Age -->
+        <label for="age">
+            <i class="fa-solid fa-calendar-days"></i> Age
+        </label>
+        <input type="number" id="age" placeholder="Enter your age">
+
+        <!-- Admit Card -->
+        <label for="admitCard">
+            <i class="fa-solid fa-id-card"></i> Admit Card
+        </label>
+        <select id="admitCard">
+            <option value="no">No</option>
+            <option value="yes">Yes</option>
+        </select>
+
+        <!-- Fee Paid -->
+        <label for="feePaid">
+            <i class="fa-solid fa-money-check-dollar"></i> Fee Paid
+        </label>
+        <select id="feePaid">
+            <option value="no">No</option>
+            <option value="yes">Yes</option>
+        </select>
+
+        <!-- Late Minutes -->
+        <label for="lateMinutes">
+            <i class="fa-solid fa-clock"></i> Late Minutes
+        </label>
+        <input type="number" id="lateMinutes" placeholder="Minutes late">
+
+        <!-- Warnings -->
+        <label for="warningsCount">
+            <i class="fa-solid fa-triangle-exclamation"></i> Warnings Count
+        </label>
+        <input type="number" id="warningsCount" placeholder="Number of warnings">
+
+        <!-- Button -->
+        <button onclick="checkEntry()">
+            <i class="fa-solid fa-door-open"></i> Check Entry
+        </button>
+
+        <!-- Result -->
+        <div id="result" class="result"></div>
+    </div>
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
